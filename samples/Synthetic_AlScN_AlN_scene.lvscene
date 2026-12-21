@@ -1,0 +1,552 @@
+{
+  "version": 1,
+  "phases": [
+    {
+      "name": "Synthetic average AlScN",
+      "lattice": [
+        [
+          3.112,
+          0.0,
+          0.0
+        ],
+        [
+          -1.556,
+          2.695071056577173,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.982
+        ]
+      ],
+      "sites": [
+        {
+          "label": "M1",
+          "species": {
+            "Al": 0.67,
+            "Sc": 0.33
+          },
+          "frac": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.0
+          ],
+          "style": {
+            "color": "",
+            "radius": null,
+            "opacity": null,
+            "visible": true
+          },
+          "adp": [
+            [
+              0.01,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.014,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.023
+            ]
+          ],
+          "moment": null,
+          "polar": null,
+          "axial": null
+        },
+        {
+          "label": "M2",
+          "species": {
+            "Al": 0.67,
+            "Sc": 0.33
+          },
+          "frac": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.5
+          ],
+          "style": {
+            "color": "",
+            "radius": null,
+            "opacity": null,
+            "visible": true
+          },
+          "adp": [
+            [
+              0.01,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.014,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.023
+            ]
+          ],
+          "moment": null,
+          "polar": null,
+          "axial": null
+        },
+        {
+          "label": "N1",
+          "species": {
+            "N": 1.0
+          },
+          "frac": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.382
+          ],
+          "style": {
+            "color": "",
+            "radius": null,
+            "opacity": null,
+            "visible": true
+          },
+          "adp": [
+            [
+              0.012,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.012,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.012
+            ]
+          ],
+          "moment": null,
+          "polar": null,
+          "axial": null
+        },
+        {
+          "label": "N2",
+          "species": {
+            "N": 1.0
+          },
+          "frac": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.882
+          ],
+          "style": {
+            "color": "",
+            "radius": null,
+            "opacity": null,
+            "visible": true
+          },
+          "adp": [
+            [
+              0.012,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.012,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.012
+            ]
+          ],
+          "moment": null,
+          "polar": null,
+          "axial": null
+        }
+      ],
+      "id": "0eabd7e1843c490a9e6a5ca9c8d45c11",
+      "bounds": [
+        [
+          -1.0,
+          2.0
+        ],
+        [
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          1.5
+        ]
+      ],
+      "planes": [
+        {
+          "hkl": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "offset": 1.15,
+          "keep_below": true,
+          "enabled": true,
+          "show": true
+        }
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "opacity": 0.9,
+      "visible": true,
+      "inclusive": false,
+      "labels": false,
+      "ellipsoids": false,
+      "probability": 0.5,
+      "show_moments": true,
+      "vector_scale": 0.3,
+      "show_bonds": true,
+      "bond_rules": [
+        {
+          "first": "Al",
+          "second": "N",
+          "minimum": 1.5,
+          "maximum": 2.3,
+          "color": "#aab4c0",
+          "radius": 0.075,
+          "opacity": 1.0,
+          "visible": true
+        }
+      ],
+      "poly_rules": [
+        {
+          "center": "Al",
+          "neighbor": "N",
+          "minimum": 1.5,
+          "maximum": 2.3,
+          "color": "#e6ac54",
+          "opacity": 0.35,
+          "edges": true,
+          "visible": true
+        }
+      ],
+      "show_hbonds": false,
+      "hbond_options": {
+        "donors": [
+          "O",
+          "N",
+          "F"
+        ],
+        "acceptors": [
+          "O",
+          "N",
+          "F"
+        ],
+        "dh_max": 1.3,
+        "ha_max": 2.5,
+        "da_max": 3.5,
+        "angle_min": 150.0
+      }
+    },
+    {
+      "name": "Illustrative AlN layer",
+      "lattice": [
+        [
+          3.112,
+          0.0,
+          0.0
+        ],
+        [
+          -1.556,
+          2.695071056577173,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.982
+        ]
+      ],
+      "sites": [
+        {
+          "label": "Al1",
+          "species": {
+            "Al": 1.0
+          },
+          "frac": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.0
+          ],
+          "style": {
+            "color": "",
+            "radius": null,
+            "opacity": null,
+            "visible": true
+          },
+          "adp": [
+            [
+              0.01,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.014,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.023
+            ]
+          ],
+          "moment": null,
+          "polar": null,
+          "axial": null
+        },
+        {
+          "label": "Al2",
+          "species": {
+            "Al": 1.0
+          },
+          "frac": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.5
+          ],
+          "style": {
+            "color": "",
+            "radius": null,
+            "opacity": null,
+            "visible": true
+          },
+          "adp": [
+            [
+              0.01,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.014,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.023
+            ]
+          ],
+          "moment": null,
+          "polar": null,
+          "axial": null
+        },
+        {
+          "label": "N1",
+          "species": {
+            "N": 1.0
+          },
+          "frac": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.382
+          ],
+          "style": {
+            "color": "",
+            "radius": null,
+            "opacity": null,
+            "visible": true
+          },
+          "adp": [
+            [
+              0.012,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.012,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.012
+            ]
+          ],
+          "moment": null,
+          "polar": null,
+          "axial": null
+        },
+        {
+          "label": "N2",
+          "species": {
+            "N": 1.0
+          },
+          "frac": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.882
+          ],
+          "style": {
+            "color": "",
+            "radius": null,
+            "opacity": null,
+            "visible": true
+          },
+          "adp": [
+            [
+              0.012,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.012,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.012
+            ]
+          ],
+          "moment": null,
+          "polar": null,
+          "axial": null
+        }
+      ],
+      "id": "ba69491d82a74fb09a0764bf6f305155",
+      "bounds": [
+        [
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "planes": [],
+      "angles": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "shift": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "opacity": 1.0,
+      "visible": true,
+      "inclusive": false,
+      "labels": false,
+      "ellipsoids": false,
+      "probability": 0.5,
+      "show_moments": true,
+      "vector_scale": 0.3,
+      "show_bonds": true,
+      "bond_rules": [
+        {
+          "first": "Al",
+          "second": "N",
+          "minimum": 1.5,
+          "maximum": 2.3,
+          "color": "#aab4c0",
+          "radius": 0.075,
+          "opacity": 1.0,
+          "visible": true
+        }
+      ],
+      "poly_rules": [],
+      "show_hbonds": false,
+      "hbond_options": {
+        "donors": [
+          "O",
+          "N",
+          "F"
+        ],
+        "acceptors": [
+          "O",
+          "N",
+          "F"
+        ],
+        "dh_max": 1.3,
+        "ha_max": 2.5,
+        "da_max": 3.5,
+        "angle_min": 150.0
+      }
+    }
+  ],
+  "measurements": [
+    {
+      "refs": [
+        {
+          "phase": "0eabd7e1843c490a9e6a5ca9c8d45c11",
+          "site": 0,
+          "image": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "0eabd7e1843c490a9e6a5ca9c8d45c11",
+          "site": 2,
+          "image": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "id": "c2c9077129d440869059f640af6243c9",
+      "visible": true
+    },
+    {
+      "refs": [
+        {
+          "phase": "0eabd7e1843c490a9e6a5ca9c8d45c11",
+          "site": 0,
+          "image": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "ba69491d82a74fb09a0764bf6f305155",
+          "site": 0,
+          "image": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "id": "e4cfd3d267d14c8a9040b6f68eba6936",
+      "visible": true
+    }
+  ],
+  "camera": {},
+  "colors": {}
+}
