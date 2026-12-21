@@ -1,0 +1,8 @@
+.buildenv/
+.venv/
+build/
+dist/
+installer/
+__pycache__/
+selftest.txt
+LatticeView_*_Portable.zip

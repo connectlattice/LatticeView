@@ -1,0 +1,12 @@
+PySide6
+pyvista
+pyvistaqt
+vtk
+pymatgen
+numpy
+scipy
+matplotlib
+Pillow
+h5py
+ase
+xraydb
